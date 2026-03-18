@@ -129,7 +129,7 @@ It loads the training data, preprocesses everything, trains a RandomForest, and 
 
 ## Maintenance & Monitoring
 
-Honestly, I learned a lot about what can go wrong in production, so here's my plan to keep this thing working:
+Here's my plan to keep this thing working:
 
 ### When Should I Retrain?
 
